@@ -1,0 +1,6 @@
+{
+  "name": "OrderFlow Pro",
+  "description": "Professional crypto order-flow and charting terminal with Footprint, Bookmap Heatmap, Big Trades, Volume Profile, live 2x2 Dashboard, and Pro Chart indicators powered by direct exchange APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

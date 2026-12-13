@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">OrderFlow Pro</string>
+    <string name="tab_footprint">Footprint</string>
+    <string name="tab_heatmap">Heatmap</string>
+    <string name="tab_big_trades">Big Trades</string>
+    <string name="tab_volume_profile">Profile</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_pro_chart">Pro Chart</string>
+    <string name="search_coins_hint">Search all coins (BTC, ETH, SOL, PEPE...)</string>
+    <string name="connection_lost_title">Connection Lost</string>
+    <string name="retry_action">Retry</string>
+    <string name="settings_title">Terminal Settings</string>
+    <string name="indicator_library_title">Indicator Library</string>
+    <string name="recording_channel_name">Heatmap Background Recorder</string>
+    <string name="recording_channel_desc">Keeps recording live order book depth snapshots while backgrounded</string>
+    <string name="recording_notification_title">OrderFlow Pro Recording</string>
+</resources>
